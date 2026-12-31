@@ -33,6 +33,12 @@
         "OnDevice_SpeachToText_TinyASR_SPMTests/compile-sources",
       ],
     }, {
+      "path": "README.md",
+      "target-membership": [
+        "OnDevice_SpeachToText_TinyASR_SPM/resources",
+        "OnDevice_SpeachToText_TinyASR_SPMTests/resources",
+      ],
+    }, {
       "kind": "group",
       "path": "Results",
       "children": [
