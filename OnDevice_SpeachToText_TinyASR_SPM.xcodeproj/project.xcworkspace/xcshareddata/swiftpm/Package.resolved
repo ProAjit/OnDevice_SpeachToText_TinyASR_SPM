@@ -1,0 +1,15 @@
+{
+  "originHash" : "a9dacab657833d81365e7a44ae334518b26a22f5f4a8e01afb8bc4b9a047c090",
+  "pins" : [
+    {
+      "identity" : "tinyasrkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ProAjit/TinyASRKit",
+      "state" : {
+        "revision" : "adaf359f6d7eaa045af30af590d65febc0ff0deb",
+        "version" : "1.0.1"
+      }
+    }
+  ],
+  "version" : 3
+}
