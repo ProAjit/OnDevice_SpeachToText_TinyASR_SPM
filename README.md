@@ -7,7 +7,7 @@ A SwiftUI demo of on-device speech recognition in **English, Hindi and Marathi**
 ## Demo
 | English | Hindi | Marathi with English words |
 |---|---|---|
-| <img src="Results/IMG_9113.PNG" width="250" alt="Hindi transcript"> | <img src="Results/IMG_9114.PNG" width="250" alt="Hindi transcript"> | <img src="Results/IMG_9115.PNG" width="250" alt="Marathi transcript with English words"> |
+| <img src="Results/IMG_9116.PNG" width="250" alt="Hindi transcript"> | <img src="Results/IMG_9114.PNG" width="250" alt="Hindi transcript"> | <img src="Results/IMG_9115.PNG" width="250" alt="Marathi transcript with English words"> |
 
 [▶ Watch the screen recording](Results/ScreenRecording_12-31-2026%2015-52-20_1.MP4)
 
