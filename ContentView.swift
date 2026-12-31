@@ -35,7 +35,7 @@ struct ContentView: View {
             .disabled(asr.isListening)
 
             ScrollView {
-                (Text(asr.committed) + Text(" " + asr.partial).foregroundColor(.secondary))
+                Text("\(Text(asr.committed)) \(Text(asr.partial).foregroundColor(.secondary))")
                     .font(.title3)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
