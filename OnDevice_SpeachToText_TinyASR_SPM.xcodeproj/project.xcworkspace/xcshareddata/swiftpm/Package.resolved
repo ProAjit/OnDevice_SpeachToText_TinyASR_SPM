@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ProAjit/TinyASRKit",
       "state" : {
-        "revision" : "adaf359f6d7eaa045af30af590d65febc0ff0deb",
-        "version" : "1.0.1"
+        "revision" : "f85bd2cf0051a26f21c7323292bcd681f2afa0d5",
+        "version" : "1.0.3"
       }
     }
   ],

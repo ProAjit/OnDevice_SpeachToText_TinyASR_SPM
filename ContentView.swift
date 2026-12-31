@@ -27,7 +27,8 @@ struct ContentView: View {
 
     var body: some View {
         VStack(spacing: 16) {
-            Text("TinyASR Demo").font(.title.bold())
+            Text("On Device AI").font(.headline.bold())
+            Text("Speech To Text Conversion").font(.subheadline.bold())
             Picker("Language", selection: $language) {
                 ForEach(languages, id: \.0) { Text($0.1).tag($0.0) }
             }

@@ -15,12 +15,38 @@
       "kind": "remote",
       "repository": "https://github.com/ProAjit/TinyASRKit",
       "version": {
-        "up-to-next-major-version": "1.0.1",
+        "up-to-next-major-version": "1.0.3",
       },
     },
   ],
   "files": [
-    { "kind": "folder", "path": "OnDevice_SpeachToText_TinyASR_SPM", "target-membership": [ "OnDevice_SpeachToText_TinyASR_SPM" ] },
+    {
+      "path": "Assets.xcassets",
+      "target-membership": [
+        "OnDevice_SpeachToText_TinyASR_SPM/resources",
+        "OnDevice_SpeachToText_TinyASR_SPMTests/resources",
+      ],
+    }, {
+      "path": "ContentView.swift",
+      "target-membership": [
+        "OnDevice_SpeachToText_TinyASR_SPM/compile-sources",
+        "OnDevice_SpeachToText_TinyASR_SPMTests/compile-sources",
+      ],
+    }, {
+      "kind": "group",
+      "path": "Results",
+      "children": [
+        { "path": "IMG_9114.PNG" },
+        { "path": "IMG_9115.PNG" },
+        { "path": "ScreenRecording_12-31-2026 15-52-20_1.MP4" },
+      ],
+    }, {
+      "path": "OnDevice_SpeachToText_TinyASR_SPMApp.swift",
+      "target-membership": [
+        "OnDevice_SpeachToText_TinyASR_SPM/compile-sources",
+        "OnDevice_SpeachToText_TinyASR_SPMTests/compile-sources",
+      ],
+    },
     { "kind": "folder", "path": "OnDevice_SpeachToText_TinyASR_SPMTests", "target-membership": [ "OnDevice_SpeachToText_TinyASR_SPMTests" ] },
     { "kind": "folder", "path": "OnDevice_SpeachToText_TinyASR_SPMUITests", "target-membership": [ "OnDevice_SpeachToText_TinyASR_SPMUITests" ] },
     {
@@ -63,6 +89,7 @@
         "DEVELOPMENT_TEAM": "4Y8B6F34DZ",
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_KEY_CFBundleDisplayName": "AI_SpeechToText",
         "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.business",
         "INFOPLIST_KEY_NSMicrophoneUsageDescription": "Used to transcribe your speech on this device",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
