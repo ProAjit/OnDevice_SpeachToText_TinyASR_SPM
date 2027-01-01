@@ -1,8 +1,11 @@
 # On Device AI: Speech to Text (iOS)
 
 A SwiftUI demo of on-device speech recognition in **English, Hindi and Marathi**, using the
-[TinyASRKit](https://github.com/ProAjit/TinyASRKit) Swift package, built on TinyASR. Unofficial, not affiliated with Telegram
-[TinyASR](https://github.com/dkaraush/tinyasr). Speech is processed on the iPhone.
+[TinyASRKit](https://github.com/ProAjit/TinyASRKit) Swift package, built on
+[TinyASR](https://github.com/dkaraush/tinyasr). 
+Speech is processed on the iPhone.
+An independent proof of concept showing multilingual, on-device speech recognition in a native SwiftUI app. 
+Not affiliated with or endorsed by Telegram.
 
 ## Demo
 | English | Hindi | Marathi with English words |
